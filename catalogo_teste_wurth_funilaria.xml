@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <emblue_head>
+    <emblue_item>produto</emblue_item>
+    <emblue_item_property search="title">titulo</emblue_item_property>
+    <emblue_item_property search="image">imagem</emblue_item_property>
+    <emblue_item_property search="description">descricao</emblue_item_property>
+    <emblue_item_property>id</emblue_item_property>
+    <emblue_item_property>divisao</emblue_item_property>
+    <emblue_item_property>subdivisao</emblue_item_property>
+    <emblue_item_property>link</emblue_item_property>
+    <emblue_item_property>preco</emblue_item_property>
+  </emblue_head>
+  <produto>
+    <id>WURTH-FUN-001</id>
+    <divisao>AUTO</divisao>
+    <subdivisao>FUNILARIA</subdivisao>
+    <titulo>Lixa d'Água para Funilaria G1200</titulo>
+    <imagem>https://example.com/imagens/lixa-g1200.jpg</imagem>
+    <descricao>Folha de lixa d'água para lixamento, polimento e preparação de superfícies automotivas.</descricao>
+    <link>https://example.com/produtos/lixa-g1200</link>
+    <preco>0.00</preco>
+  </produto>
+  <produto>
+    <id>WURTH-FUN-002</id>
+    <divisao>AUTO</divisao>
+    <subdivisao>FUNILARIA</subdivisao>
+    <titulo>PU Funilaria Cinza 230 ml</titulo>
+    <imagem>https://example.com/imagens/pu-funilaria-cinza-230ml.jpg</imagem>
+    <descricao>Polímero híbrido modificado para vedação e calafetação de partes internas e externas de automóveis, ônibus e caminhões.</descricao>
+    <link>https://example.com/produtos/pu-funilaria-cinza-230ml</link>
+    <preco>0.00</preco>
+  </produto>
+</root>
